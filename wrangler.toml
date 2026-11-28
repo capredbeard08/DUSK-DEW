@@ -1,6 +1,6 @@
 # Deployed to Cloudflare Workers via Workers Builds (Git integration): build `npm run build`, deploy `npx wrangler deploy`.
 # Freebuff Sites deployment uses freebuff.deploy.json instead.
-name = "dusk-and-dew"
+name = "dusk-dew"
 main = "dist/worker.js"
 compatibility_date = "2026-01-01"
 
